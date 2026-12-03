@@ -110,6 +110,8 @@ Write short declarative sentences with no long dash and no colon as a connector.
 
 ## Playbooks
 
-Match the task to a playbook and open its steps at `playbooks/<title>.md`, with the title in kebab case. Copy its steps into the todolist tool first. Large, cross-cutting, or unattended work, or a task no playbook fits, routes to the **figure-it-out** skill.
+Playbook selection is a hard gate and the first step of every run. It lands before any diagnosis or action. Enumerate the playbooks that ship in `playbooks/`, pick one by name as governing, and record the pick before anything else. The record is the first todolist item (`Governing playbook: <title>`) and a named line in the reply or report. If no playbook fits, record that statement the same way and proceed only with it on record, never silently. Large, cross-cutting, or unattended work still routes to the **figure-it-out** skill.
+
+The governing playbook's steps are the run's checklist. Open them at `playbooks/<title>.md`, with the title in kebab case, and copy them into the todolist tool. Skipping a step requires a recorded reason in its todolist entry.
 
 Investigation, Bug fix, Perf issue, Hillclimb, Runtime forensics, Trace forensics, Feature, Refactoring, Prototype, Visual parity, Authoring a skill, Eval, Babysit, Shipping, Autonomous run, Autopilot-full, Autopilot-stack, Session pickup, Pause safely, Multi-phase plan, Worktree cleanup, Opening a PR.
